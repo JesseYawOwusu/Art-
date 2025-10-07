@@ -1,0 +1,267 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #111;
+  line-height: 1.6;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Arial Black', sans-serif;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+}
+
+p {
+  margin: 0 0 18px;
+}
+
+.lead {
+  color: #333;
+}
+
+.btn-location {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  margin-top: 16px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.btn-text {
+  background: #d87d4a;
+  color: #fff;
+  padding: 12px 22px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  display: inline-block;
+}
+
+.btn-arrow {
+  background: #000;
+  color: #fff;
+  padding: 12px 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-location .btn-text, .btn-location .btn-arrow {
+  transition: background .14s ease;
+}
+
+.btn-location:hover .btn-text {
+  background: #c36e3e;
+}
+
+.btn-location:hover .btn-arrow {
+  background: #222;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(240px, 38%) 1fr;
+  min-height: 78vh;
+  width: 100%;
+  align-items: center;
+  overflow: visible;
+}
+
+.hero-left {
+  background: #000;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: clamp(24px, 6vw, 80px);
+  position: relative;
+  overflow: visible;
+}
+
+.hero-left h1 {
+  margin: 0;
+  font-size: clamp(2.6rem, 6.5vw, 7rem);
+  line-height: 0.92;
+  text-align: right;
+  white-space: nowrap;
+  transform: translateX(clamp(8px, 4vw, 64px));
+}
+
+.hero-right {
+  display: flex;
+  gap: clamp(20px, 4vw, 64px);
+  align-items: center;
+  padding: clamp(18px, 4vw, 80px);
+  background: #fff;
+  position: relative;
+}
+
+.hero-media {
+  flex: 0 0 clamp(260px, 52%, 720px);
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 6px;
+  max-height: clamp(220px, 44vh, 560px);
+  display: block;
+}
+
+.hero-panel {
+  flex: 1 1 320px;
+  max-width: 460px;
+  color: #333;
+}
+
+.intro {
+  padding: 62px 0;
+  display: flex;
+  gap: 36px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.intro-text {
+  flex: 1 1 360px;
+  max-width: 560px;
+}
+
+.intro-img {
+  flex: 1 1 340px;
+  max-width: 520px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.gallery {
+  padding: 62px 0;
+}
+
+.gallery.container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.gallery .tall {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.right-col {
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: 18px;
+}
+
+.wide {
+  width: 100%;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.inspired-content {
+  background: #000;
+  color: #fff;
+  padding: 28px;
+  border-radius: 6px;
+  text-align: left;
+}
+
+.site-footer {
+  background: #000;
+  color: #fff;
+  padding: 40px 0;
+}
+
+.footer-inner {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-left h4 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.footer-right {
+  max-width: 640px;
+  color: #ddd;
+}
+
+.footer-socials a {
+  margin-left: 12px;
+  display: inline-block;
+}
+
+@media (min-width: 768px) {
+  .gallery.container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .hero-left h1 {
+    transform: translateX(clamp(20px, 6vw, 140px));
+  }
+  .gallery.container {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .hero-left {
+    justify-content: center;
+    padding: 26px 18px;
+  }
+  .hero-left h1 {
+    transform: none;
+    font-size: 2.6rem;
+    white-space: normal;
+    text-align: center;
+  }
+  .hero-right {
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px;
+  }
+  .hero-media, .hero-panel {
+    width: 100%;
+    max-width: 100%;
+  }
+  .hero-panel {
+    text-align: center;
+  }
+  .intro {
+    padding: 36px 0;
+  }
+  .footer-inner {
+    padding: 0 24px;
+  }
+}
